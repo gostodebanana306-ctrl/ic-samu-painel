@@ -1,0 +1,389 @@
+{
+ "atualizadoEm": "2026-12-08",
+ "etapas": [
+  {
+   "_id": "fA1",
+   "projeto": "fatores",
+   "codigo": "A1",
+   "nome": "Revisão de literatura",
+   "ordem": 1,
+   "status": "andamento",
+   "faixas": [
+    {
+     "i": 0,
+     "f": 3
+    },
+    {
+     "i": 8,
+     "f": 9
+    }
+   ]
+  },
+  {
+   "_id": "fA2",
+   "projeto": "fatores",
+   "codigo": "A2",
+   "nome": "Coleta e tabulação",
+   "ordem": 2,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 1,
+     "f": 3
+    }
+   ]
+  },
+  {
+   "_id": "fA3",
+   "projeto": "fatores",
+   "codigo": "A3",
+   "nome": "Análise dos dados",
+   "ordem": 3,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 3,
+     "f": 5
+    }
+   ]
+  },
+  {
+   "_id": "fA4",
+   "projeto": "fatores",
+   "codigo": "A4",
+   "nome": "Relatório parcial",
+   "ordem": 4,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 5,
+     "f": 5
+    }
+   ]
+  },
+  {
+   "_id": "fA5",
+   "projeto": "fatores",
+   "codigo": "A5",
+   "nome": "Relatório final",
+   "ordem": 5,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 10,
+     "f": 12
+    }
+   ]
+  },
+  {
+   "_id": "fA6",
+   "projeto": "fatores",
+   "codigo": "A6",
+   "nome": "Resumo para a Jornada de IC",
+   "ordem": 6,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 10,
+     "f": 10
+    }
+   ]
+  },
+  {
+   "_id": "fA7",
+   "projeto": "fatores",
+   "codigo": "A7",
+   "nome": "Material para publicação",
+   "ordem": 7,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 11,
+     "f": 12
+    }
+   ]
+  },
+  {
+   "_id": "mA1",
+   "projeto": "mapeamento",
+   "codigo": "A1",
+   "nome": "Revisão de literatura",
+   "ordem": 1,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 0,
+     "f": 3
+    },
+    {
+     "i": 8,
+     "f": 9
+    }
+   ]
+  },
+  {
+   "_id": "mA2",
+   "projeto": "mapeamento",
+   "codigo": "A2",
+   "nome": "Coleta e tabulação",
+   "ordem": 2,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 1,
+     "f": 3
+    }
+   ]
+  },
+  {
+   "_id": "mA3",
+   "projeto": "mapeamento",
+   "codigo": "A3",
+   "nome": "Análise espacial e mapas",
+   "ordem": 3,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 3,
+     "f": 5
+    }
+   ]
+  },
+  {
+   "_id": "mA4",
+   "projeto": "mapeamento",
+   "codigo": "A4",
+   "nome": "Relatório parcial",
+   "ordem": 4,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 5,
+     "f": 5
+    }
+   ]
+  },
+  {
+   "_id": "mA5",
+   "projeto": "mapeamento",
+   "codigo": "A5",
+   "nome": "Relatório final",
+   "ordem": 5,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 10,
+     "f": 12
+    }
+   ]
+  },
+  {
+   "_id": "mA6",
+   "projeto": "mapeamento",
+   "codigo": "A6",
+   "nome": "Resumo para a Jornada de IC",
+   "ordem": 6,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 10,
+     "f": 10
+    }
+   ]
+  },
+  {
+   "_id": "mA7",
+   "projeto": "mapeamento",
+   "codigo": "A7",
+   "nome": "Material para publicação",
+   "ordem": 7,
+   "status": "nao",
+   "faixas": [
+    {
+     "i": 11,
+     "f": 12
+    }
+   ]
+  }
+ ],
+ "tarefas": [
+  {
+   "_id": "t1",
+   "texto": "Reunião com a prof.ª Lúcia (estatística): levar a lista de variáveis, a variável dependente e os pontos de atenção",
+   "etapa": "A3",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800000,
+   "origem": "claude"
+  },
+  {
+   "_id": "t2",
+   "texto": "Revisar o texto do projeto trocando \"relacionado\" por \"associado\" e alinhando o método",
+   "etapa": "",
+   "projeto": "fatores",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800001,
+   "origem": "claude"
+  },
+  {
+   "_id": "t3",
+   "texto": "Confirmar os ciclos de vida do Ministério da Saúde e a fonte para citar no método",
+   "etapa": "A1",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800002,
+   "origem": "claude"
+  },
+  {
+   "_id": "t4",
+   "texto": "Separar a literatura: diferenças entre sexos (nosso) e distribuição espacial (mapeamento)",
+   "etapa": "A1",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800003,
+   "origem": "claude"
+  },
+  {
+   "_id": "t5",
+   "texto": "Confirmar o tamanho da população (6.174 casos ou cerca de 21 mil?) e usar o mesmo número em todo o texto",
+   "etapa": "A2",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800004,
+   "origem": "claude"
+  },
+  {
+   "_id": "t6",
+   "texto": "Montar as tabelas quando a análise chegar: n e %, resíduo ajustado, p com o número do teste, legenda",
+   "etapa": "A3",
+   "projeto": "fatores",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800005,
+   "origem": "claude"
+  },
+  {
+   "_id": "t7",
+   "texto": "Entregar o relatório parcial com o item que mostra que estamos dentro do prazo",
+   "etapa": "A4",
+   "projeto": "fatores",
+   "prazo": "2027-02-28",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796752800006,
+   "origem": "claude"
+  }
+ ],
+ "orientacoes": [
+  {
+   "_id": "o1",
+   "data": "2026-12-08",
+   "tipo": "Orientadora",
+   "projeto": "comum",
+   "titulo": "1ª orientação com a orientadora",
+   "resumo": "Foco: comparar homens e mulheres. Análise descritiva (n e %), qui-quadrado ou exato de Fisher e resíduo ajustado. Usar \"associados\", nunca \"relacionados\". Idade em ciclos de vida do Ministério da Saúde. A prof.ª Lúcia (estatística) roda as análises; o grupo monta e interpreta as tabelas. Relatório parcial até fevereiro de 2027. Versão feita a partir do rascunho; o áudio da reunião ainda será transcrito para completar.",
+   "link": "arquivos/relatorio-1a-orientacao.pdf",
+   "criadoEm": 1796752800000,
+   "origem": "claude"
+  }
+ ],
+ "documentos": [
+  {
+   "_id": "d0",
+   "titulo": "Projeto – Fatores associados (versão atual)",
+   "categoria": "Projeto",
+   "projeto": "fatores",
+   "url": "arquivos/projeto-fatores-associados.pdf",
+   "nota": "PDF gerado a partir do .docx de 08/12/2026",
+   "criadoEm": 1796752799000,
+   "origem": "claude",
+   "pdf": true
+  },
+  {
+   "_id": "d1",
+   "titulo": "Relatório da 1ª orientação (08/12/2026)",
+   "categoria": "Orientações",
+   "projeto": "comum",
+   "url": "arquivos/relatorio-1a-orientacao.pdf",
+   "nota": "Resumo, decisões, conceitos e pontos de atenção",
+   "criadoEm": 1796752800000,
+   "origem": "claude",
+   "pdf": true
+  }
+ ],
+ "literatura": [
+  {
+   "_id": "l1",
+   "titulo": "Mortality due to external causes of undetermined intent in the Brazilian regions, 2012 to 2021",
+   "autores": "Oliveira et al.",
+   "ano": "2025",
+   "revista": "Ciência & Saúde Coletiva, v. 30, n. 10",
+   "url": "https://www.scielo.br/j/csc/a/y3CQMPSvhqXFWKKrLVFjkFK/?lang=en",
+   "projeto": "comum",
+   "nota": "Sudeste com maior prevalência de causas externas (2012–2021): serve à introdução dos dois projetos.",
+   "status": "usado",
+   "criadoEm": 1796752800001,
+   "origem": "claude"
+  },
+  {
+   "_id": "l2",
+   "titulo": "Hiato de gênero na expectativa de vida: o impacto da mortalidade por causas externas em Minas Gerais, Brasil (1980-2018)",
+   "autores": "Passarelli-Araujo, Souza e Siviero",
+   "ano": "2026",
+   "revista": "Ciência & Saúde Coletiva, v. 31, n. 4",
+   "url": "https://www.scielo.br/j/csc/a/4sNGFsKrVhPvxBSP3nwwZZk/?lang=en",
+   "projeto": "fatores",
+   "nota": "Maior mortalidade masculina em todos os anos: base para a comparação entre sexos.",
+   "status": "usado",
+   "criadoEm": 1796752800002,
+   "origem": "claude"
+  },
+  {
+   "_id": "l3",
+   "titulo": "Estimates of mortality from external causes in Brazil, 2010-2019: methodology for redistribution of garbage causes",
+   "autores": "Soares Filho et al.",
+   "ano": "2024",
+   "revista": "Cadernos de Saúde Pública, v. 40, n. 10",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11654112/",
+   "projeto": "comum",
+   "nota": "Causas externas como principal causa de mortalidade prematura.",
+   "status": "usado",
+   "criadoEm": 1796752800003,
+   "origem": "claude"
+  },
+  {
+   "_id": "l4",
+   "titulo": "Triage criteria for trauma centers and in-hospital mortality of victims of external causes: a Brazilian cohort",
+   "autores": "Vieira et al.",
+   "ano": "2025",
+   "revista": "Ciência & Saúde Coletiva, v. 30, n. 10",
+   "url": "https://www.scielo.br/j/csc/a/tYZnMb5KmGYB7dStwt4Z8Kk/?lang=en",
+   "projeto": "comum",
+   "nota": "Papel da sistematização do atendimento pré-hospitalar às causas externas.",
+   "status": "usado",
+   "criadoEm": 1796752800004,
+   "origem": "claude"
+  }
+ ],
+ "novidades": [
+  {
+   "_id": "n1",
+   "texto": "Site do grupo no ar, com os dois projetos: fatores associados e mapeamento",
+   "projeto": "comum",
+   "em": 1796755000000,
+   "origem": "claude",
+   "link": ""
+  }
+ ]
+}
