@@ -72,6 +72,7 @@ ul.clean{list-style:none;margin:0;padding:0}
 .late{color:var(--fa);font-weight:700}
 .tag{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--soft);color:var(--mut);white-space:nowrap}
 .tag .dot{width:7px;height:7px;margin-right:5px}
+.tag.pend{background:color-mix(in srgb,var(--warn) 18%,transparent);color:light-dark(#7a5400,#f0b429)}a.tag{text-decoration:none;color:var(--ma)}
 .tag.claude{background:color-mix(in srgb,var(--ma) 14%,transparent);color:var(--ma)}
 .empty{color:var(--mut);padding:10px 0;margin:0}
 section[data-v]{display:none}section[data-v].on{display:block}
@@ -360,7 +361,7 @@ function renderDocs(){
  $('#dChips').innerHTML=cats.map(c=>'<button type="button" data-c="'+esc(c)+'" aria-pressed="'+(c===dcat)+'">'+esc(c)+'</button>').join('');
  const L=V.filter(d=>dcat==='Todas'||d.categoria===dcat).sort((a,b)=>CATS.indexOf(a.categoria)-CATS.indexOf(b.categoria)||(b.criadoEm||0)-(a.criadoEm||0));
  $('#dlist').innerHTML=L.length?L.map(d=>{const u=safeUrl(d.assetId?'/_blob/'+d.assetId:d.url);
-  return '<tr data-id="'+esc(d._id)+'"><td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(d.titulo)+'</a>':esc(d.titulo))+(d.pdf||d.assetId?' <span class="tag">PDF</span>':'')+ctag(d)+(d.nota?'<span class="note">'+esc(d.nota)+'</span>':'')+'</td><td class="c">'+esc(d.categoria)+'</td><td>'+ptag(d.projeto)+'</td><td class="c">'+fmtTs(d.criadoEm)+'</td><td class="edit"><button type="button" class="lnk dg" data-del="documentos">Excluir</button></td></tr>'}).join(''):'<tr><td colspan="5" class="empty">Nenhum documento.</td></tr>'}
+  return '<tr data-id="'+esc(d._id)+'"><td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(d.titulo)+'</a>':esc(d.titulo))+(d.pdf||d.assetId?' <span class="tag">PDF</span>':'')+(safeUrl(d.word)?' <a class="tag" href="'+esc(safeUrl(d.word))+'" target="_blank" rel="noopener">baixar Word</a>':'')+(d.pendente?' <span class="tag pend">'+esc(d.pendente)+'</span>':'')+ctag(d)+(d.nota?'<span class="note">'+esc(d.nota)+'</span>':'')+'</td><td class="c">'+esc(d.categoria)+'</td><td>'+ptag(d.projeto)+'</td><td class="c">'+fmtTs(d.criadoEm)+'</td><td class="edit"><button type="button" class="lnk dg" data-del="documentos">Excluir</button></td></tr>'}).join(''):'<tr><td colspan="5" class="empty">Nenhum documento.</td></tr>'}
 $('#dChips').addEventListener('click',ev=>{const b=ev.target.closest('button[data-c]');if(b){dcat=b.dataset.c;renderDocs()}});
 $('#fD').addEventListener('submit',async ev=>{ev.preventDefault();if(!db)return;const msg=$('#dM'),file=$('#dF').files[0],url=$('#dL').value.trim();
  if(url&&!safeUrl(url)){msg.textContent='Use um link https://';return}if(!url&&!file){msg.textContent='Informe um link ou um arquivo.';return}

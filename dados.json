@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08",
+ "atualizadoEm": "2026-12-09",
  "etapas": [
   {
    "_id": "fA1",
@@ -283,6 +283,28 @@
    "status": "afazer",
    "criadoEm": 1796752800006,
    "origem": "claude"
+  },
+  {
+   "_id": "t8",
+   "texto": "Preencher a Tabela 1 (perfil) e a Tabela 2 (atendimento) no modelo da orientadora quando a análise da prof.ª Lúcia chegar",
+   "etapa": "A3",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796862720000,
+   "origem": "claude"
+  },
+  {
+   "_id": "t9",
+   "texto": "Confirmar com a orientadora a lista de municípios (20 ou 22) e a inclusão da USI no método",
+   "etapa": "A2",
+   "projeto": "comum",
+   "prazo": "",
+   "responsavel": "",
+   "status": "afazer",
+   "criadoEm": 1796862720001,
+   "origem": "claude"
   }
  ],
  "orientacoes": [
@@ -296,6 +318,17 @@
    "link": "arquivos/relatorio-1a-orientacao.pdf",
    "criadoEm": 1796752800000,
    "origem": "claude"
+  },
+  {
+   "_id": "o2",
+   "data": "2026-12-09",
+   "tipo": "Orientadora",
+   "projeto": "comum",
+   "titulo": "Modelo da Tabela 1 enviado pela orientadora",
+   "link": "arquivos/tabela-1-modelo.pdf",
+   "criadoEm": 1796862720000,
+   "origem": "claude",
+   "resumo": "Status: modelo em branco. Os números dependem da análise da prof.ª Lúcia (estatística), que ainda não está pronta.\n\nO que a tabela pede: cada variável em linhas, com quatro colunas de dados: População (N), Mulher (n), Homem (n) e p-valor. O p vem do qui-quadrado de Pearson (¹); o ² marca as células com resíduo ajustado > 1,96; o * marca p < 0,05. Legenda com as siglas (ATT, USA, USB, USI, PA/UPA) e fonte.\n\nVariáveis: ciclo de vida; ocorrência (ATT, queda, agressão, outros); período da semana; turno da solicitação; período do plantão; município; origem do chamado; gravidade presumida; tipo de recurso (USA, USB, USI); transporte para serviço de saúde; destino (hospital, PA/UPA).\n\nA anotação no topo sugere dividir em duas: Tabela 1 com o perfil (dados demográficos) e Tabela 2 com o atendimento.\n\nPontos para ajustar no nosso uso:\n• O título e o ciclo de vida (≥ 80 e 60 a 79 anos) vieram de um estudo só com idosos. Para nós entram criança, adolescente, adulto e idoso (Ministério da Saúde) e o título passa a ser sobre causas externas segundo o sexo.\n• O modelo lista 22 municípios (inclui Laranja da Serra e Santa Leopoldina); o projeto escrito cita 20. Confirmar qual lista vale. Corrigir \"Domingo Martins\" para Domingos Martins.\n• Recurso: o modelo tem USA, USB e USI; o projeto fala só em suporte básico e avançado. Incluir USI no método.\n• Gravidade: ordenar do mais grave ao menos grave (vermelho, amarelo, verde, azul).\n• Se algum teste for exato de Fisher, acrescentar a nota correspondente na legenda.\n• O cabeçalho \"Análise descritiva / Análise inferencial\" está desalinhado com as colunas; vale acertar na versão final."
   }
  ],
  "documentos": [
@@ -320,6 +353,19 @@
    "criadoEm": 1796752800000,
    "origem": "claude",
    "pdf": true
+  },
+  {
+   "_id": "d2",
+   "titulo": "Tabela 1 – modelo enviado pela orientadora",
+   "categoria": "Estatística",
+   "projeto": "comum",
+   "url": "arquivos/tabela-1-modelo.pdf",
+   "word": "arquivos/tabela-1-modelo.docx",
+   "pdf": true,
+   "pendente": "Aguardando a análise da estatística",
+   "nota": "Modelo em branco: população, mulheres e homens (n e %), p do qui-quadrado e resíduo ajustado. Os números virão da prof.ª Lúcia.",
+   "criadoEm": 1796862720000,
+   "origem": "claude"
   }
  ],
  "literatura": [
@@ -384,6 +430,14 @@
    "em": 1796755000000,
    "origem": "claude",
    "link": ""
+  },
+  {
+   "_id": "n2",
+   "texto": "Modelo da Tabela 1 da orientadora adicionado (aguardando a análise da estatística)",
+   "projeto": "comum",
+   "em": 1796862720002,
+   "origem": "claude",
+   "link": "arquivos/tabela-1-modelo.pdf"
   }
  ]
 }
